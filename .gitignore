@@ -1,12 +1,30 @@
+# Secrets — never commit these
 .env
+.env.*
+!.env.example
 env.yaml
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Python
 venv/
+.venv/
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
+
+# Local data, caches and logs
 *.pkl
 *.db
 uploads/
+mlruns/
 mcp_debug.log
-*.db
-__pycache__/
 %APPDATA%/
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
